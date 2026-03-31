@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>SNOW SCRIPTS</title>
+
+<style>
+
+body{
+background:#0f0f0f;
+font-family:Arial;
+color:white;
+text-align:center;
+}
+
+.container{
+width:700px;
+margin:auto;
+margin-top:60px;
+}
+
+.script-box{
+background:#1b1b1b;
+padding:20px;
+border-radius:10px;
+margin-top:20px;
+}
+
+.code{
+background:black;
+padding:15px;
+border-radius:8px;
+text-align:left;
+white-space:pre-wrap;
+word-break:break-word;
+}
+
+button{
+margin-top:10px;
+padding:10px 20px;
+background:#00ff9c;
+border:none;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#00cc7a;
+}
+
+</style>
+</head>
+<body>
+
+<h1>SNOW SCRIPTS</h1>
+<p>Copie seus scripts abaixo</p>
+
+<div class="container">
+
+<div class="script-box">
+<h2>OMG HUB</h2>
+<div class="code" id="script1">
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/20f318386e3fbf069ee3fa797cfc9f34.lua"))()
+</div>
+<button onclick="copiar('script1')">Copiar Script</button>
+</div>
+
+<div class="script-box">
+<h2>Script Tela Esticada</h2>
+<div class="code" id="script2">
+getgenv().Resolution = { [".gg/scripters"] = 0.65 }
+
+local Camera = workspace.CurrentCamera
+
+if getgenv().gg_scripters == nil then
+
+game:GetService("RunService").RenderStepped:Connect(
+
+function()
+
+Camera.CFrame = Camera.CFrame * CFrame.new(0, 0, 0, 1, 0, 0, 0, getgenv().Resolution [".gg/scripters"], 0, 0, 0, 1)
+
+end
+
+)
+
+end
+
+getgenv().gg_scripters = "Aori0001"
+</div>
+<button onclick="copiar('script2')">Copiar Script</button>
+</div>
+
+<div class="script-box">
+<h2>NIGHT HUB</h2>
+<div class="code" id="script3">
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-NightMystic/Night-Mystic-/refs/heads/main/NightMystic"))()
+</div>
+<button onclick="copiar('script3')">Copiar Script</button>
+</div>
+
+<div class="script-box">
+<h2>GRAVITY HUB (V1 / V2)</h2>
+<div class="code" id="script4">
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua"))()
+</div>
+<button onclick="copiar('script4')">Copiar Script</button>
+</div>
+
+<div class="script-box">
+<h2>Hermanos PVP</h2>
+<div class="code" id="script5">
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hermanos-dev/hermanos-hub/refs/heads/main/Loader.lua"))()
+</div>
+<button onclick="copiar('script5')">Copiar Script</button>
+</div>
+
+<div class="script-box">
+<h2>Banana Free</h2>
+<div class="code" id="script6">
+loadstring(game:HttpGet("https://raw.githubusercontent.com/aloaloalo322/sssdas/refs/heads/main/cc"))()
+</div>
+<button onclick="copiar('script6')">Copiar Script</button>
+</div>
+
+<div class="script-box">
+<h2>Hitbox Volleyball Legends</h2>
+<div class="code" id="script7">
+loadstring(game:HttpGet("https://raw.githubusercontent.com/scriptshubzeck/Zeckhubv1/refs/heads/main/zeckhub"))()
+</div>
+<button onclick="copiar('script7')">Copiar Script</button>
+</div>
+
+<div class="script-box">
+<h2>Hitbox / FOV / ESP</h2>
+<p>Criado por: @darkk.zz</p>
+
+<div class="code" id="script8">
+loadstring(game:HttpGet("https://raw.githubusercontent.com/darkzin-script/dark-scripters/refs/heads/main/README.lua"))()
+</div>
+
+<button onclick="copiar('script8')">Copiar Script</button>
+</div>
+
+</div>
+
+<script>
+
+function copiar(id){
+
+let texto = document.getElementById(id).innerText
+
+navigator.clipboard.writeText(texto)
+
+alert("Script copiado!")
+
+}
+
+</script>
+
+</body>
+</html>
